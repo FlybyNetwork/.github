@@ -1,0 +1,34 @@
+name: Bug
+description: Something doesn't work, or not as the docs say
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "A hole that could cost somebody something doesn't belong here. [Report it privately](https://github.com/FlybyNetwork/flyby/security/advisories/new) instead. Please paste no keys either."
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release, the commit from `git rev-parse --short HEAD`, or the address of the page if it's on our site
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did, and what happened
+      description: Each step, so that we can repeat it
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+  - type: input
+    id: machine
+    attributes:
+      label: Your computer
+      description: The system and its processor, and the browser if it's about a page
+  - type: textarea
+    id: output
+    attributes:
+      label: What it printed
+      description: The last lines in the terminal or in the browser's console
+      render: text
